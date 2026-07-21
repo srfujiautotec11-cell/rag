@@ -1,0 +1,11 @@
+streamlit
+python-dotenv
+python-docx
+langchain-community
+langchain_text_splitters
+google-genai
+psycopg
+psycopg-binary
+numpy
+pgvector
+PyMuPDF
